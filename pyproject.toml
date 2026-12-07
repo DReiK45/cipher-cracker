@@ -12,6 +12,11 @@ license = { text = "MIT" }
 
 [project.scripts]
 crypto-lab = "crypto_lab.cli:main"
+[tool.setuptools]
+packages = ["crypto_lab", "crypto_lab.data"]
+
+[tool.setuptools.package-data]
+"crypto_lab" = ["data/*.txt"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
