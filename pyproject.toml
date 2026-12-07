@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crypto-lab"
+version = "0.1.0"
+description = "Классические шифры и их вскрытие: Цезарь, Виженер, подстановка"
+requires-python = ">=3.10"
+authors = [{ name = "DReiK45" }]
+license = { text = "MIT" }
+
+[project.scripts]
+crypto-lab = "crypto_lab.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
